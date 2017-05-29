@@ -192,7 +192,7 @@ comments: true
 **Note**: Pasting code snippets provided by 3rd parties into the body will have undesired side effects (and may not work at all), because pages are loaded and swapped via JavaScript.
 
 ## Enabling Google Analytics
-Enabling Google Analytics is as simple as setting the `google_analytics` key in `_config.yml` .
+Enabling Google Analytics is as simple as setting the `google_analytics` key in `_config.yml`.
 
     google_analytics: UA-84025722-2
 
@@ -202,7 +202,7 @@ Conversely, if you want to disable it, you only have to remove the key and no GA
 
 ***
 
-Continue with [Migration](https://github.com/hydejack/wiki/migration) »
+Continue with [Migration](https://github.com/qwtel/hydejack/wiki/migration) »
 
 [blog]: https://qwtel.com/hydejack/blog/
 [posts]: https://qwtel.com/hydejack/posts/
