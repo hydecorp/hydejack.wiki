@@ -22,12 +22,12 @@ Should you discover a mistake in the docs (or a bug in general) feel free to [op
 * [Versions] -- Version history of Hydejack.
 * [Licenses] -- Open Source license texts of libraries used by Hydejack.
 
-[installation]: https://github.com/qwtel/hydejack/wiki/installation/
-[configuration]: https://github.com/qwtel/hydejack/wiki/configuration/
-[migration]: https://github.com/qwtel/hydejack/wiki/migration/
-[basics]: https://github.com/qwtel/hydejack/wiki/basics/
-[writing]: https://github.com/qwtel/hydejack/wiki/writing/
-[build]: https://github.com/qwtel/hydejack/wiki/build/
-[advanced]: https://github.com/qwtel/hydejack/wiki/advanced/
-[versions]: https://github.com/qwtel/hydejack/wiki/versions/
-[licenses]: https://github.com/qwtel/hydejack/wiki/licenses/
+[installation]: https://github.com/qwtel/hydejack/wiki/installation
+[configuration]: https://github.com/qwtel/hydejack/wiki/configuration
+[migration]: https://github.com/qwtel/hydejack/wiki/migration
+[basics]: https://github.com/qwtel/hydejack/wiki/basics
+[writing]: https://github.com/qwtel/hydejack/wiki/writing
+[build]: https://github.com/qwtel/hydejack/wiki/build
+[advanced]: https://github.com/qwtel/hydejack/wiki/advanced
+[versions]: https://github.com/qwtel/hydejack/wiki/versions
+[licenses]: https://github.com/qwtel/hydejack/wiki/licenses
