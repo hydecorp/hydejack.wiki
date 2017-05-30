@@ -25,7 +25,6 @@ Should you discover a mistake in the docs (or a bug in general) feel free to [op
 * [Versions] -- Version history of Hydejack.
 * [Licenses] -- Open Source license texts of libraries used by Hydejack.
 
-
 [installation]: installation
 [configuration]: configuration
 [migration]: migration
