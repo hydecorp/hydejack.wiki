@@ -115,4 +115,4 @@ $$
 
 ***
 
-Continue with [Build](https://github.com/qwtel/hydejack/wiki/build) »
+Continue with [Build](build) »

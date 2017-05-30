@@ -4,11 +4,13 @@ Should you discover a mistake in the docs (or a bug in general) feel free to [op
 
 **NOTE**: While this manual tries to be beginner-friendly, as a user of Jekyll it is assumed that you are comfortable with editing multiple text files and running shell commands.
 
+
 ## Getting started
 
 * [Installation] -- How to install and run Hydejack.
 * [Configuration] -- Once Jekyll is running you can start with basic configuration.
 * [Migration] -- You can skip this if you haven't used Hydejack before.
+
 
 ## Using Hydejack
 
@@ -17,17 +19,19 @@ Should you discover a mistake in the docs (or a bug in general) feel free to [op
 * [Build] -- How to build the static files for deployment.
 * [Advanced] -- Guides for more advanced tasks.
 
+
 ## Miscellaneous
 
 * [Versions] -- Version history of Hydejack.
 * [Licenses] -- Open Source license texts of libraries used by Hydejack.
 
-[installation]: https://github.com/qwtel/hydejack/wiki/installation
-[configuration]: https://github.com/qwtel/hydejack/wiki/configuration
-[migration]: https://github.com/qwtel/hydejack/wiki/migration
-[basics]: https://github.com/qwtel/hydejack/wiki/basics
-[writing]: https://github.com/qwtel/hydejack/wiki/writing
-[build]: https://github.com/qwtel/hydejack/wiki/build
-[advanced]: https://github.com/qwtel/hydejack/wiki/advanced
-[versions]: https://github.com/qwtel/hydejack/wiki/versions
-[licenses]: https://github.com/qwtel/hydejack/wiki/licenses
+
+[installation]: installation
+[configuration]: configuration
+[migration]: migration
+[basics]: basics
+[writing]: writing
+[build]: build
+[advanced]: advanced
+[versions]: versions
+[licenses]: licenses

@@ -1,6 +1,7 @@
 ## v6.2.0
 May 29 2017
 
+
 * Changed default color and image
 * Updated demo content
 * Finalized welcome and project page
@@ -12,11 +13,13 @@ May 29 2017
 ## v6.1.1
 May 23 2017
 
+
 * Add support for `lang` in front matter and `_config.yml`.
 * Add support for `keywords` in front matter and `_config.yml`.
 
 ## v6.1.0
 May 15 2017
+
 
 * Updated JS dependencies
 * Added version history and licenses to documentation
@@ -24,6 +27,7 @@ May 15 2017
 
 ## v6.0.0 (JavaScripten)
 May 3 2017
+
 
 Hydejack has always featured a JavaScript-heavy sidebar, but other than that, JS has been used sparingly. This changes with this release, which adds a ton of (optional) code that changes the feel of the theme dramatically.
 
@@ -43,12 +47,12 @@ Pages are now loaded and swapped through JavaScript. This has a number of effect
 * Added `not-found` layout.
 * Added `redirect` layout
 
-See the [the migration guide](https://github.com/qwtel/hydejack/wiki/migration) for instructions on how to upgrade.
+See the [the migration guide](migration) for instructions on how to upgrade.
 
 ### Minor
 * The "accent" font (heading font) is now used for all headings. This gives the theme a "bolder" look and was necessary for the animation: link => heading.
 * Changed default text font from "PT Serif" to "Noto Serif".
-* Added [CSS classes](https://github.com/qwtel/hydejack/wiki/writing) for styling markdown content.
+* Added [CSS classes](writing) for styling markdown content.
 * Links have a new style. They now always display an underline to make the choice of the link color less critical (darker colors were hard to distinguish from regular text).
 * Made social media icons larger and easier to tap.
 * Social media icons are now also part of the "about" sections of a post.
@@ -71,6 +75,7 @@ See the [the migration guide](https://github.com/qwtel/hydejack/wiki/migration) 
 ## v5.3.0
 Oct 1 2016
 
+
 a11y improvements
 - Use HTML5 semantics tags + roles
 - Don't set `maximum-scale=1`
@@ -83,10 +88,12 @@ Math support improvements
 ## v5.2.0
 Sep 29 2016
 
+
 Prevent structural FOUC
 
 ## v5.1.0
 Sep 28 2016
+
 
 Cross-browser compatibility improvements:
 - Added features tests
@@ -95,6 +102,7 @@ Cross-browser compatibility improvements:
 
 ## v5.0.0 (The Fast One)
 Sep 16 2016
+
 
 This major release increases page load speed dramatically. The page now scores roughly 90/100 on [Google's PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/?url=http%3A%2F%2Fqwtel.com%2Fhydejack%2F) (up from ~50) and has a high score on similar tools.
 
@@ -123,10 +131,12 @@ Not strictly part of the release, but the images have been blurred to increase t
 ## v4.0.1
 Sep 11 2016
 
+
 Fix per-page color and image
 
 ## v4.0.0 (Social Media Impocalypse)
 Aug 30 2016
+
 
 ### Breaking
 - Structure of `_config.yml` has changed
@@ -153,6 +163,7 @@ Aug 30 2016
 ## v3.0.0 (Hydejack)
 May 7 2016
 
+
 Hydejack is a pretentious two-column [Jekyll](http://jekyllrb.com) theme, stolen by [`@qwtel`](https://twitter.com/qwtel) from [Hyde](http://hyde.getpoole.com). You could say it was.. [hydejacked](http://media3.giphy.com/media/makedRIckZBW8/giphy.gif).
 
 ### Features
@@ -171,7 +182,9 @@ Features include:
 ## v2.0.0 (Hyde)
 Jan 2 2014
 
+
 ## v1.0.0 (Hyde)
 Oct 15 2013
+
 
 [tag]: http://www.minddust.com/post/tags-and-categories-on-github-pages/
