@@ -158,4 +158,4 @@ If you'd like to add examples of the new layouts, you can also copy:
 
 ***
 
-Continue with [Basics](basics) »
+Continue with [Basics](basics)

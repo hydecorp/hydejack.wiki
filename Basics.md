@@ -258,7 +258,7 @@ title: Resume
 
 ***
 
-Continue with [Writing](writing) »
+Continue with [Writing](writing)
 
 
 [about]: https://qwtel.com/hydejack/about/

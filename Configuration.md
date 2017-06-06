@@ -3,11 +3,6 @@ Besides the documentation here, the file is also extensively documented. If you'
 
 **NOTE**: When making changes to `_config.yml`, it is necessary to restart the Jekyll process for the changes to take effect.
 
-
-## Table of Contents
-* this unordered seed list will be replaced by toc as unordered list
-
-
 ## Setting `url` and `baseurl`
 The first order of business should be to set the correct `url` and `baseurl` values in `_config.yml`.
 
@@ -209,7 +204,7 @@ Conversely, if you want to disable it, you only have to remove the key and no GA
 
 ***
 
-Continue with [Migration](migration) »
+Continue with [Migration](migration)
 
 
 [blog]: https://qwtel.com/hydejack/blog/

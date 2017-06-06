@@ -115,4 +115,4 @@ $$
 
 ***
 
-Continue with [Build](build) »
+Continue with [Build](build)

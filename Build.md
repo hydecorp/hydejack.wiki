@@ -38,7 +38,7 @@ Builds on GitHub run in the `production` environment, so no further steps are ne
 
 ***
 
-Continue with [Advanced](advanced) »
+Continue with [Advanced](advanced)
 
 
 [deploy]: https://jekyllrb.com/docs/deployment-methods/
