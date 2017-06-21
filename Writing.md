@@ -5,10 +5,6 @@ so that your posts remain compatible with other Jekyll themes.
 **NOTE**: For an introduction to markdown in general, see [Mastering Markdown][mm] and [kramdown Syntax][ksyn].
 
 
-## Table of Contents
-* this unordered seed list will be replaced by toc as unordered list
-
-
 ## Adding a table of contents
 You can add a generated table of contents to any page by adding `` below a list.
 
