@@ -25,14 +25,18 @@ Posts can also be assigned to a category based on their position within the fold
 would place "Welcome to Jekyll" in the categories `jekyll` and `update`.
 Whether you use this method or not, categories will always be part of a posts URL, while tags will not, e.g.
 
-Categories | `/jekyll/update/2017/04/07/welcome-to-jekyll/`
-Tags       | `/2017/04/07/welcome-to-jekyll/`
+| | URL |
+|:-|:-|
+| Categories | `/jekyll/update/2017/04/07/welcome-to-jekyll/` |
+| Tags       | `/2017/04/07/welcome-to-jekyll/`               |
 
 As far as Jekyll is concerned, these are the only differences.
 
 ### Tags and categories in Hydejack
 Categories and tags are displayed by Hydejack below the title, after the date. Categories are displayed with the preposition "in", while tags are displayed with the preposition "on", e.g.
 
+| | Title |
+|:-|:-|
 Categories | Welcome to Jekyll¬ 07 Apr 2017 **in** Jekyll / Update
 Tags       | Welcome to Jekyll¬ 07 Apr 2017 **on** Jekyll, Update
 Both       | Welcome to Jekyll¬ 07 Apr 2017 **in** Jekyll / Update **on** Jekyll, Update
