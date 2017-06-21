@@ -3,6 +3,7 @@ Besides the documentation here, the file is also extensively documented. If you'
 
 **NOTE**: When making changes to `_config.yml`, it is necessary to restart the Jekyll process for the changes to take effect.
 
+
 ## Setting `url` and `baseurl`
 The first order of business should be to set the correct `url` and `baseurl` values in `_config.yml`.
 
@@ -36,7 +37,7 @@ It is recommended that you provide fallback values in `_config.yml`, should no o
     image: /hydejack/assets/img/nap.jpg
     color: '#A85641'
 
-**Note**: It is recommended that you use a blurred image in order for the text to remain readable. If you save a blurred image as JPG, it will also drastically reduce its file size.
+**NOTE**: It is recommended that you use a blurred image in order for the text to remain readable. If you save a blurred image as JPG, it will also drastically reduce its file size.
 
 
 ## Changing `font` and `font_heading`
@@ -53,7 +54,10 @@ The `google_fonts` key is the string necessary to fetch the fonts from Google. Y
 ![Where to find the Google Fonts string]({{ site.baseurl }}/assets/img/docs/google-fonts.png)
 
 ### Using safe web fonts
-If you prefer not to use Google Fonts and use [safe web fonts](http://www.cssfontstack.com/) instead, all you have to do is remove the `google_fonts` key entirely. In this case, `font` and `font_heading` do not have to contain more than one font.
+If you prefer not to use Google Fonts and use [safe web fonts](http://www.cssfontstack.com/) instead,
+all you have to do is set `no_google_fonts` to `true`.
+In this case, `font` and `font_heading` do not have to contain more than one font.
+You may also remove the `google_fonts` key.
 
 ## Choosing a blog layout
 Hydejack features two layouts for showing your blog posts.
@@ -89,7 +93,7 @@ At the very least, you should add an `author` key with a `name` and `email` sub-
 
     author:
       name:  Florian Klampfer
-      email: f.klampfer@gmail.com
+      email: mail@qwtel.com
 
 If you would like the author information to be displayed in the about section of a post or project\*, as well as on the about and welcome\* page, you have to provide additional information in `_data/authors.yml`. If you've installed Hydejack via zip, this file already exists. Otherwise you have to create it (and possibly the `_data` directory as well). You can find the default file [here](https://github.com/qwtel/hydejack/blob/v6/_data/authors.yml).
 
@@ -97,7 +101,7 @@ The `authors.yml` consists of key-value pairs, where the key is a shorthand for 
 
     qwtel:
       name:  Florian Klampfer
-      email: f.klampfer@gmail.com
+      email: mail@qwtel.com
 
       about: |
         Hi, I'm Florian or `@qwtel`...
@@ -168,10 +172,10 @@ Should providing a username not produce a correct link for some reason, you can 
 
 
 ### Adding an email or RSS icon
-If you'd like to add email <span class="icon-envelop"></span> or RSS <span class="icon-rss"></span> to the list, add the `email` and `rss` keys, e.g.:
+If you'd like to add email <span class="icon-mail"></span> or RSS <span class="icon-rss2"></span> to the list, add the `email` and `rss` keys, e.g.:
 
     social:
-      email: mailto:f.klampfer@gmail.com
+      email: mailto:mail@gmail.com
       rss:   https://qwtel.com/hydejack/feed.xml
 
 ## Enabling comments
@@ -189,7 +193,7 @@ comments: true
 ---
 ~~~
 
-**Note**: Pasting code snippets provided by 3rd parties into the body will have undesired side effects (and may not work at all), because pages are loaded and swapped via JavaScript.
+**NOTE**: Pasting code snippets provided by 3rd parties into the body will have undesired side effects (and may not work at all), because pages are loaded and swapped via JavaScript.
 
 
 ## Enabling Google Analytics
@@ -199,12 +203,10 @@ Enabling Google Analytics is as simple as setting the `google_analytics` key in 
 
 Conversely, if you want to disable it, you only have to remove the key and no GA code will be part of the generated pages.
 
-**Note**: Pasting code snippets provided by 3rd parties into the body will have undesired side effects (and may not work at all), because pages are loaded and swapped via JavaScript.
+**NOTE**: Pasting code snippets provided by 3rd parties into the body will have undesired side effects (and may not work at all), because pages are loaded and swapped via JavaScript.
 
 
-***
-
-Continue with [Migration](migration)
+Continue with [Basics](basics)
 
 
 [blog]: https://qwtel.com/hydejack/blog/

@@ -110,7 +110,7 @@ About pages are a frequent use case, so Hydejack has a special layout for it, wh
 [Demo][about].
 The main difference is that it will display an author's `about` text and `picture` above the regular content.
 
-To create an about page, make sure `layout` is set to `about`, and that the `author` key is set to an author defined in `_data/authors.yml`. For more on authors, see [Adding an author](configuration#adding-an-author).
+To create an about page, make sure `layout` is set to `about`, and that the `author` key is set to an author defined in `_data/authors.yml`. For more on authors, see [Adding an author]({{ site.baseurl }}{% link docs/6.4.0/configuration.md %}#adding-an-author).
 
 ~~~yml
 ---
@@ -253,10 +253,7 @@ title: Resume
 ---
 ~~~
 
-**NOTE**: You can download the final `resume.json` (minified) from the assets folder. When running locally, you can also find it at `_site/assets/resume.json`.
-
-
-***
+**NOTE**: You can download the final [`resume.json`](https://qwtel.com/hydejack/assets/resume.json) (minified) from the assets folder. When running locally, you can also find it at `_site/assets/resume.json`.
 
 Continue with [Writing](writing)
 

@@ -1,16 +1,23 @@
-There are two ways of adding 3rd party scripts.
+There are two ways of adding third party scripts.
 [Embedding](#embedding) is ideal for one-off scripts, e.g. `widgets.js` that is part of embedded tweets (see below).
 Adding [global scripts](#global-scripts) is for scripts that should be loaded on every page.
 
 ```html
 <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">The next version of Hydejack (v6.3.0) will allow embedding 3rd party scripts, like the one that comes with this tweet for example.</p>&mdash; Florian Klampfer (@qwtel) <a href="https://twitter.com/qwtel/status/871098943505039362">June 3, 2017</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">The next version of Hydejack (v6.4.0) will allow embedding 3rd party scripts, like the one that comes with this tweet for example.</p>&mdash; Florian Klampfer (@qwtel) <a href="https://twitter.com/qwtel/status/871098943505039362">June 3, 2017</a></blockquote>
 ```
 
-## Embedding
-Hydejack supports embedding 3rd party scripts directly inside markdown content. This will work in most cases, except when a script can not be loaded on a page more than once (this will occur when a user navigates to the same page twice).
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">The next version of Hydejack (v6.4.0) will allow embedding 3rd party scripts, like the one that comes with this tweet for example.</p>&mdash; Florian Klampfer (@qwtel) <a href="https://twitter.com/qwtel/status/871098943505039362">June 3, 2017</a></blockquote>
 
-**Note**: Adding "raw" script tags will make the page slow, unless they have the `async` or `defer` attribute set. For more see [below](#async-vs-defer-vs-loadjsdeferred).
+## Table of Contents
+* this unordered seed list will be replaced by toc as unordered list
+
+
+## Embedding
+Hydejack supports embedding third party scripts directly inside markdown content. This will work in most cases, except when a script can not be loaded on a page more than once (this will occur when a user navigates to the same page twice).
+
+**NOTE**: Adding "raw" script tags will make the page slow, unless they have the `async` or `defer` attribute set. For more see [below](#async-vs-defer-vs-loadjsdeferred).
 
 
 ## Global scripts
@@ -36,6 +43,7 @@ Specific to Hydejack is the `loadJSDeferred` function, which is used to load Hyd
 | Execution | asap        | before document `load` | after document `load` |
 | Ordering  | none        | preserves order        | via callback nesting  |
 | Support   | IE8+        | IE9+                   | IE5+ (Hydejack only)  |
+
 
 ## Using `loadJSDeferred` (Hydejack only)
 Using `loadJSDeferred` is slightly more work than just adding `defer` to a script tag.
@@ -96,7 +104,5 @@ Other events you can register on `_yPushState` include
 
 `y-push-state-load`
 : All embedded script tags have been inserted into the document and have finished loading.
-
-***
 
 Continue with [Build](build)

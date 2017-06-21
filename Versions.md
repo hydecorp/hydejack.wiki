@@ -1,21 +1,55 @@
+## v6.4.0
+June 21 2017
+
+
+In this release I've added a "Other Projects" section to the bottom of each project page,
+making it easier for users to navigate through your collection and discover other projects.
+Also, it's now possible to display larger (data-) tables that were previously cut off (especially on mobile devices).
+
+For more on how to add tables, see the new section in [docs/writing][writing].
+
+Smaller changes include a reduced usage of horizontal lines and a more "semantic" use of `hr` elements.
+Specifically, the semantics of the resume layout have been improved.
+
+### Minor
+* Added "Other Projects" section to the bottom of the project layout (similar to "Related Posts")
+* Added CSS classes that make viewing larger (data-) tables possible
+* Added section on tables to [docs/writing][writing]
+* Reduced use of `<hr/>` elements, using CSS borders instead.
+* Improved semantic HTML of resume
+* Follow favicon best practices and include example icons
+* Added `no_google_fonts` option
+
+### Design
+* Reduced number of horizontal lines, making many layouts feel less "cluttered" (esp. `blog` layout)
+* Made link hover styles consistent across the board
+* Visually separated `thead` and `tbody` and `tfoot` within tables.
+* Changed RSS and email icons
+* Removed top margin for consecutive headings, e.g. when using `h3` immediately after `h2`.
+
+### Fixes
+* Fixed bug that caused inline math to be moved to the end of a paragraph when dynamically loading a page.
+* Fixed bug that caused layout to break in IE11.
+* Fixed bug that caused the project animation to "jump" when using long project titles.
+* No more empty attributes on `img` tags.
+
 ## v6.3.0
 June 6 2017
 
 
-This release makes including 3rd party plugins easier.
+This release makes including third party plugins easier.
 Until now, the push state approach to loading new pages has been interfering with embedded `script` tags.
 This version changes this by simulating the sequential loading of script tags on a fresh page load.
 
 This approach should work in a majority of cases, but can still cause problems with scripts that can't be added more than once per page.
-
-If an issue can't be resolved, there's now also the option to disable push state by setting `disable_push_state: true` in `config.yml`.
+If an issue can't be resolved, there's now the option to disable push state by setting `disable_push_state: true` in `config.yml`.
 
 ### Minor
 * Support embedding `script` tags in markdown content
 * Add `disable_push_state` option to `_config.yml`
 * Add `disable_drawer` option to `_config.yml`
 * Rename syntax highlighting file to `syntax.scss`
-* Added chapter on 3rd party scripts to documentation
+* Added [chapter on third party scripts][scripts] to documentation
 
 ### Design
 * Add subtle intro animation
@@ -74,12 +108,12 @@ Pages are now loaded and swapped through JavaScript. This has a number of effect
 * Added `not-found` layout.
 * Added `redirect` layout
 
-See the [the migration guide](migration) for instructions on how to upgrade.
+See the [the migration guide][migration] for instructions on how to upgrade.
 
 ### Minor
 * The "accent" font (heading font) is now used for all headings. This gives the theme a "bolder" look and was necessary for the animation: link => heading.
 * Changed default text font from "PT Serif" to "Noto Serif".
-* Added [CSS classes](writing) for styling markdown content.
+* Added [CSS classes][writing] for styling markdown content.
 * Links have a new style. They now always display an underline to make the choice of the link color less critical (darker colors were hard to distinguish from regular text).
 * Made social media icons larger and easier to tap.
 * Social media icons are now also part of the "about" sections of a post.
@@ -215,3 +249,6 @@ Oct 15 2013
 
 
 [tag]: http://www.minddust.com/post/tags-and-categories-on-github-pages/
+[migration]: migration
+[writing]: writing
+[scripts]: scripts

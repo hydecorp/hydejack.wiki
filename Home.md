@@ -1,5 +1,5 @@
 Here you should be able to find everything you need to know to accomplish the most common tasks when blogging with Hydejack.
-Should you think something is missing, [please let me know](mailto:f.klampfer@gmail.com).
+Should you think something is missing, [please let me know](mailto:mail@qwtel.com).
 Should you discover a mistake in the docs (or a bug in general) feel free to [open an issue](https://github.com/qwtel/hydejack/issues) on GitHub.
 
 **NOTE**: While this manual tries to be beginner-friendly, as a user of Jekyll it is assumed that you are comfortable with editing multiple text files and running shell commands.
@@ -7,8 +7,8 @@ Should you discover a mistake in the docs (or a bug in general) feel free to [op
 
 ## Getting started
 * [Installation] -- How to install and run Hydejack.
-* [Configuration] -- Once Jekyll is running you can start with basic configuration.
 * [Migration] -- You can skip this if you haven't used Hydejack before.
+* [Configuration] -- Once Jekyll is running you can start with basic configuration.
 
 
 ## Using Hydejack
