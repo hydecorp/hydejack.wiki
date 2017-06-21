@@ -8,66 +8,47 @@ so that your posts remain compatible with other Jekyll themes.
 ## Adding a table of contents
 You can add a generated table of contents to any page by adding `` below a list.
 
-Example: see above
-
 Markdown:
 ~~~md
 * this unordered seed list will be replaced by toc as unordered list
+{:toc}
 
 ~~~
 
 ## Adding message boxes
 You can add a message box by adding the `message` class to a paragraph.
 
-Example:
-
-**NOTE**: You can add a message box.
-
-
 Markdown:
 ~~~markdown
 **NOTE**: You can add a message box.
-
+{:.message}
 ~~~
 
 ## Adding large text
 You can add large text by adding the `lead` class to the paragraph.
 
-Example:
-
-You can add large text.
-
-
 Markdown:
 ~~~markdown
 You can add large text.
-
+{:.lead}
 ~~~
 
 ## Adding large images
 You can make an image span the full width by adding the `lead` class.
 
-Example:
-
-![Full-width image](https://placehold.it/800x100)
-
 Markdown:
 ~~~markdown
 ![Full-width image](https://placehold.it/800x100)
+{:.lead}
 ~~~
 
 ## Adding large quotes
 You can make a quote "pop out" by adding the `lead` class.
 
-Example:
-
-> You can make a quote "pop out".
-
-
 Markdown:
 ~~~
 > You can make a quote "pop out".
-
+{:.lead}
 ~~~
 
 ## Adding faded text
@@ -76,15 +57,10 @@ You can gray out text by adding the `faded` class.
 Use this sparingly and for information that is not essential
 --- or you don't want viewers to read at all, like when you pull a line form a dirty rap song..
 
-Example:
-
-I'm faded, faded, faded.
-
-
 Markdown:
 ~~~md
 I'm faded, faded, faded.
-
+{:.faded}
 ~~~
 
 ## Adding tables
@@ -106,18 +82,6 @@ Adding either `scroll-table` or `scroll-table-small` to the CSS classes of a tab
 The `-small` version will only enable scrolling on "small" screens (< 1080px wide).
 This is useful when the table displays correctly on desktop, but not mobile.
 
-Example:
-
-| Default aligned |Left aligned| Center aligned  | Right aligned  | Default aligned |Left aligned| Center aligned  | Right aligned  | Default aligned |Left aligned| Center aligned  | Right aligned  | Default aligned |Left aligned| Center aligned  | Right aligned  |
-|-----------------|:-----------|:---------------:|---------------:|-----------------|:-----------|:---------------:|---------------:|-----------------|:-----------|:---------------:|---------------:|-----------------|:-----------|:---------------:|---------------:|
-| First body part |Second cell | Third cell      | fourth cell    | First body part |Second cell | Third cell      | fourth cell    | First body part |Second cell | Third cell      | fourth cell    | First body part |Second cell | Third cell      | fourth cell    |
-| Second line     |foo         | **strong**      | baz            | Second line     |foo         | **strong**      | baz            | Second line     |foo         | **strong**      | baz            | Second line     |foo         | **strong**      | baz            |
-| Third line      |quux        | baz             | bar            | Third line      |quux        | baz             | bar            | Third line      |quux        | baz             | bar            | Third line      |quux        | baz             | bar            |
-| Second body     |            |                 |                | Second body     |            |                 |                | Second body     |            |                 |                | Second body     |            |                 |                |
-| 2 line          |            |                 |                | 2 line          |            |                 |                | 2 line          |            |                 |                | 2 line          |            |                 |                |
-| Footer row      |            |                 |                | Footer row      |            |                 |                | Footer row      |            |                 |                | Footer row      |            |                 |                |
-
-
 Markdown:
 ~~~md
 | Default aligned |Left aligned| Center aligned  | Right aligned  | Default aligned |Left aligned| Center aligned  | Right aligned  | Default aligned |Left aligned| Center aligned  | Right aligned  | Default aligned |Left aligned| Center aligned  | Right aligned  |
@@ -130,7 +94,7 @@ Markdown:
 | 2 line          |            |                 |                | 2 line          |            |                 |                | 2 line          |            |                 |                | 2 line          |            |                 |                |
 |=================+============+=================+================|=================+============+=================+================|=================+============+=================+================|=================+============+=================+================|
 | Footer row      |            |                 |                | Footer row      |            |                 |                | Footer row      |            |                 |                | Footer row      |            |                 |                |
-
+{:.scroll-table}
 ~~~
 
 ### Flip Table
@@ -141,23 +105,6 @@ You can enable this behavior by adding `flip-table` or `flip-table-small` to the
 Again, the `-small` version will only enable scrolling on "small" screens (< 1080px wide).
 
 **NOTE**: This approach only works on simple tables that have a single `tbody` and an optional `thead`.
-
-
-Example:
-
-| Default aligned |Left aligned| Center aligned  | Right aligned  | Default aligned |Left aligned| Center aligned  | Right aligned  | Default aligned |Left aligned| Center aligned  | Right aligned  | Default aligned |Left aligned| Center aligned  | Right aligned  |
-|-----------------|:-----------|:---------------:|---------------:|-----------------|:-----------|:---------------:|---------------:|-----------------|:-----------|:---------------:|---------------:|-----------------|:-----------|:---------------:|---------------:|
-| First body part |Second cell | Third cell      | fourth cell    | First body part |Second cell | Third cell      | fourth cell    | First body part |Second cell | Third cell      | fourth cell    | First body part |Second cell | Third cell      | fourth cell    |
-| Second line     |foo         | **strong**      | baz            | Second line     |foo         | **strong**      | baz            | Second line     |foo         | **strong**      | baz            | Second line     |foo         | **strong**      | baz            |
-| Third line      |quux        | baz             | bar            | Third line      |quux        | baz             | bar            | Third line      |quux        | baz             | bar            | Third line      |quux        | baz             | bar            |
-| 4th line        |quux        | baz             | bar            | 4th line        |quux        | baz             | bar            | 4th line        |quux        | baz             | bar            | 4th line        |quux        | baz             | bar            |
-| 5th line        |quux        | baz             | bar            | 5th line        |quux        | baz             | bar            | 5th line        |quux        | baz             | bar            | 5th line        |quux        | baz             | bar            |
-| 6th line        |quux        | baz             | bar            | 6th line        |quux        | baz             | bar            | 6th line        |quux        | baz             | bar            | 6th line        |quux        | baz             | bar            |
-| 7th line        |quux        | baz             | bar            | 7th line        |quux        | baz             | bar            | 7th line        |quux        | baz             | bar            | 7th line        |quux        | baz             | bar            |
-| 8th line        |quux        | baz             | bar            | 8th line        |quux        | baz             | bar            | 8th line        |quux        | baz             | bar            | 8th line        |quux        | baz             | bar            |
-| 9th line        |quux        | baz             | bar            | 9th line        |quux        | baz             | bar            | 9th line        |quux        | baz             | bar            | 9th line        |quux        | baz             | bar            |
-| 10th line       |quux        | baz             | bar            | 10th line       |quux        | baz             | bar            | 10th line       |quux        | baz             | bar            | 10th line       |quux        | baz             | bar            |
-
 
 Markdown:
 ~~~md
@@ -173,7 +120,7 @@ Markdown:
 | 8th line        |quux        | baz             | bar            | 8th line        |quux        | baz             | bar            | 8th line        |quux        | baz             | bar            | 8th line        |quux        | baz             | bar            |
 | 9th line        |quux        | baz             | bar            | 9th line        |quux        | baz             | bar            | 9th line        |quux        | baz             | bar            | 9th line        |quux        | baz             | bar            |
 | 10th line       |quux        | baz             | bar            | 10th line       |quux        | baz             | bar            | 10th line       |quux        | baz             | bar            | 10th line       |quux        | baz             | bar            |
-
+{:.flip-table}
 ~~~
 
 Two things to keep in mind when using `scroll-table`, `flip-table`, `scroll-table-small`, or `flip-table-small`:
@@ -235,36 +182,12 @@ Instead, `aligned` should be used, e.g. `\begin{aligned} ... \end{aligned}`.
 
 
 ### Inline
-Example:
-
-Lorem ipsum $$ f(x) = x^2 $$.
-
 Markdown:
 ~~~md
 Lorem ipsum $$ f(x) = x^2 $$.
 ~~~
 
 ### Block
-Example:
-
-$$
-\begin{aligned}
-  \phi(x,y) &= \phi \left(\sum_{i=1}^n x_ie_i, \sum_{j=1}^n y_je_j \right) \\[2em]
-            &= \sum_{i=1}^n \sum_{j=1}^n x_i y_j \phi(e_i, e_j)            \\[2em]
-            &= (x_1, \ldots, x_n)
-               \left(\begin{array}{ccc}
-                 \phi(e_1, e_1)  & \cdots & \phi(e_1, e_n) \\
-                 \vdots          & \ddots & \vdots         \\
-                 \phi(e_n, e_1)  & \cdots & \phi(e_n, e_n)
-               \end{array}\right)
-               \left(\begin{array}{c}
-                 y_1    \\
-                 \vdots \\
-                 y_n
-               \end{array}\right)
-\end{aligned}
-$$
-
 Markdown:
 
 ~~~latex
