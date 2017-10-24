@@ -3,7 +3,7 @@ Besides the documentation here, the [default `_config.yml`](https://github.com/q
 is also documented extensively.
 
 **NOTE**: When making changes to `_config.yml`, it is necessary to restart the Jekyll process for the changes to take effect.
-{:.message}
+
 
 ## Setting `url` and `baseurl`
 The first order of business should be to set the correct `url` and `baseurl` values in `_config.yml`.
@@ -51,7 +51,7 @@ accent_color: '#A85641'
 
 **NOTE**: I recommend using a blurred image in order for the text to remain readable.
 If you save a blurred image as JPG, it will also drastically reduce its file size.
-{:.message}
+
 
 
 The `accent_image` is optional. If you leave it out, Hydejack will use the `accent_color` as background (slightly darkened).
@@ -181,7 +181,7 @@ These are defined on a per-author basis, so make sure you've followed the steps 
 download [`social.yml`](https://github.com/qwtel/hydejack/blob/master/_data/social.yml)
 and put it into `_data` in the root directory.
 This is necessary because gem-based themes do not support including `_data`.
-{:.message}
+
 
 You can add a link to a social network by adding an entry to the `social` key in to an author.
 It consists of the name of the social network as key and your username within that network as value, e.g.
@@ -218,7 +218,7 @@ social:
 **NOTE**: You can add any platform, even if it's not defined in [`social.yml`](https://github.com/qwtel/hydejack/blob/master/_data/social.yml),
 by providing a complete URL. However, a fallback icon <span class="icon-link"></span> will be used when no icon is available.
 Supplying your own icons is an [advanced topic](advanced.md).
-{:.message}
+
 
 
 ### Adding an email or RSS icon
@@ -292,8 +292,8 @@ You may also change the strings used for formatting dates and times (look out fo
 but be aware that the values you provide need to be valid
 Ruby [format directives](http://ruby-doc.org/core-2.4.1/Time.html#method-i-strftime).
 
-Continue with [Basics](basics.md){:.heading.flip-title}
-{:.read-more}
+Continue with [Basics](basics.md)
+
 
 [blog]: https://qwtel.com/hydejack/blog/
 [posts]: https://qwtel.com/hydejack/posts/

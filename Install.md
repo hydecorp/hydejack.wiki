@@ -38,7 +38,7 @@ Your site's root dir should look something like this
 **NOTE**: Hydejack works with Jekyll's default `config.yml`, but it is recommended that you replace it with
 [Hydejack's default config file](https://github.com/qwtel/hydejack/blob/master/_data/_config.yml).
 It contains the names of all config options known to Hydejack and provides sensible defaults (like minifying HTML and CSS in production builds).
-{:.message}
+
 
 Next, you'll want to add `jekyll-theme-hydejack` as a dependency by adding the following line to the `Gemfile`.
 
@@ -119,7 +119,7 @@ The following list describes what each of those are
 
 `upgrade`
 : Contains only the files and folders needed for upgrading form an earlier version of Hydejack (6.0.0 or above).
-  See the [Upgrade]{:.heading.flip-title} for more.
+  See the [Upgrade] for more.
 
 `favicon.psd`
 : A Photoshop template to help with generating the favicon, apple touch icon, etc.
@@ -149,7 +149,7 @@ $ bundle install
 ~~~
 
 **NOTE**: If you are missing the `bundle` command, you can install Bundler by running `gem install bundler`.
-{:.message}
+
 
 Now you can run Jekyll on your local machine:
 
@@ -160,8 +160,8 @@ $ bundle exec jekyll serve
 and point your browser to <http://localhost:4000> to see Hydejack in action.
 
 
-Continue with [Config](config.md){:.heading.flip-title}
-{:.read-more}
+Continue with [Config](config.md)
+
 
 
 [upgrade]: upgrade.md

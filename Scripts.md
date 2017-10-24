@@ -6,7 +6,7 @@ Adding [global scripts](#global-scripts) is for scripts that should be loaded on
 Hydejack supports embedding third party scripts directly inside markdown content. This will work in most cases, except when a script can not be loaded on a page more than once (this will occur when a user navigates to the same page twice).
 
 **NOTE**: Adding "raw" script tags will make the page slow, unless they have the `async` or `defer` attribute set. For more see [below](#async-vs-defer-vs-loadjsdeferred).
-{:.message}
+
 
 Example:
 
@@ -51,7 +51,7 @@ It has various advantages which are detailed in the table below.
 | Execution | asap        | before document `load` | after document `load` |
 | Ordering  | none        | preserves order        | via callback nesting  |
 | Support   | IE8+        | IE9+                   | IE5+ (Hydejack only)  |
-{:.flip-table-small}
+
 
 ### Using `loadJSDeferred`
 Using `loadJSDeferred` is slightly more work than just adding `defer` to a script tag.
@@ -119,5 +119,4 @@ hydejack:
 ```
 
 
-Continue with [Build](build.md){:.heading.flip-title}
-{:.read-more}
+Continue with [Build](build.md)

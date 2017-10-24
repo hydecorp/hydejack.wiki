@@ -1,6 +1,6 @@
-**NOTE**: Before upgrading from v6 to v7, make sure you've read the [CHANGELOG](../../CHANGELOG.md){:.heading.flip-title},
+**NOTE**: Before upgrading from v6 to v7, make sure you've read the [CHANGELOG](../../CHANGELOG.md),
 especially the part about the [license change](../../CHANGELOG.md#license-v7).
-{:.message}
+
 
 ## Via gem
 Upgrading the the gem-based theme is as easy as running
@@ -23,12 +23,12 @@ Generally, you'll want to copy these files and folders:
 * `Gemfile.lock`
 
 and merge them with your existing folder. However, you'll also want to check out `_data` and `_config.yml` for any changes
-and read latest entries to the [CHANGELOG](../../CHANGELOG.md){:.heading.flip-title}.
+and read latest entries to the [CHANGELOG](../../CHANGELOG.md).
 
 **NOTE**: If you've modified any of Hydejack's internal files, your changes will most likely be overwritten
 and you have to apply them again.
 Make sure you've made a backup before overwriting any files.
-{:.message}
+
 
 ## Via git
 The latest version sits on the `master` branch of [qwtel/hydejack](https://github.com/qwtel/hydejack).
@@ -45,7 +45,7 @@ Buyers of the PRO version will find the files necessary for an upgrade in the `u
 **NOTE**: If you've modified any of Hydejack's internal files, your changes will most likely be overwritten
 and you have to apply them again.
 Make sure you've made a backup before overwriting any files.
-{:.message}
+
 
 The archive also contains `.patch` files, that you can apply to your repository via [git-apply](https://git-scm.com/docs/git-apply).
 Using this method, git will generate merge conflicts when changes in the patch conflict with any of your changes.
@@ -116,7 +116,7 @@ You'll want to move your static assets there.
 
 
 **NOTE**: When making changes to `_config.yml`, it is necessary to restart the Jekyll process for the changes to take effect.
-{:.message}
+
 
 
 #### Restoring the tags
@@ -188,5 +188,4 @@ Hydejack now has a dedicated layout for about pages.
 To use it, open `about.md` and change the `layout` in the front matter to `about`
 and delete `{\% include about-short.html author=site.author %\}`.
 
-Continue with [Config](config.md){:.heading.flip-title}
-{:.read-more}
+Continue with [Config](config.md)

@@ -77,8 +77,8 @@ $ cd ..
 More on [user, organization, and project pages](https://help.github.com/articles/user-organization-and-project-pages/).
 
 
-Continue with [Advanced](advanced.md){:.heading.flip-title}
-{:.read-more}
+Continue with [Advanced](advanced.md)
+
 
 [deploy]: https://jekyllrb.com/docs/deployment-methods/
 [lsa]: https://en.wikipedia.org/wiki/Latent_semantic_analysis
